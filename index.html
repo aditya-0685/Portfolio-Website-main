@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Gupta | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<!-- Header -->
+<header id="header">
+  <div class="container">
+    <nav>
+      <img src="Images/logo.jpg" class="logo" alt="Logo" />
+      <ul id="sidemenu">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+      </ul>
+      <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+    </nav>
+    <div class="header-text fade-in">
+      <p>UI/UX Designer</p>
+      <h1>Hi, I'm <span>Aditya</span> Gupta<br>Welcome to my portfolio</h1>
+    </div>
+  </div>
+</header>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="row">
+      <div class="about-col-1">
+        <img src="Images/Aditya.jpg" alt="Aditya" />
+      </div>
+      <div class="about-col-2">
+        <h1 class="sub-title">About Me</h1>
+        <p>Hi! I'm Aditya Gupta, a B.Tech CSE student passionate about web design and development.</p>
+        <div class="tab-titles">
+          <p class="tab-links active-links" onclick="opentab('skills')">Skills</p>
+          <p class="tab-links" onclick="opentab('experience')">Experience</p>
+          <p class="tab-links" onclick="opentab('education')">Education</p>
+        </div>
+        <div class="tab-contents active-tab" id="skills">
+          <ul>
+            <li><span>UI/UX</span><br>Designing Web/App interfaces</li>
+            <li><span>Web Development</span><br>Building responsive websites</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="experience">
+          <ul>
+            <li><span>2023 - Present</span><br>Learning Web Development on Udemy</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="education">
+          <ul>
+            <li><span>2021 - 2025</span><br>B.Tech CSE, Galgotias University</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <h1 class="sub-title">My Services</h1>
+    <div class="services-list">
+      <div class="card">
+        <i class="fa-solid fa-clone"></i>
+        <h2>Web Design</h2>
+        <p>Creating modern and responsive designs.</p>
+        <a href="#">Learn more</a>
+      </div>
+      <div class="card">
+        <i class="fa-brands fa-figma"></i>
+        <h2>UI/UX Design</h2>
+        <p>Crafting user-friendly interfaces.</p>
+        <a href="#">Learn more</a>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-compass-drafting"></i>
+        <h2>App Design</h2>
+        <p>Designing engaging mobile experiences.</p>
+        <a href="#">Learn more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+  <div class="container">
+    <h1 class="sub-title">My Work</h1>
+    <div class="work-list">
+      <div class="work">
+        <img src="Images/Sustainable.avif" alt="Sustainable Ecommerce" />
+        <div class="layer">
+          <h3>Sustainable Ecommerce</h3>
+          <p>Eco-friendly products at the best prices.</p>
+          <a href="#"><i class="fa-solid fa-link"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="Images/work-2.png" alt="Music Player" />
+        <div class="layer">
+          <h3>Music Player</h3>
+          <p>Listen to music for free anytime.</p>
+          <a href="#"><i class="fa-solid fa-link"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="Images/work-3.png" alt="Shopping App" />
+        <div class="layer">
+          <h3>Shopping App</h3>
+          <p>Connect with global sellers instantly.</p>
+          <a href="#"><i class="fa-solid fa-link"></i></a>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="btn">See More</a>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contact-left">
+        <h1 class="sub-title">Contact Me</h1>
+        <p><i class="fa-solid fa-envelope"></i> adityagupta0685@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> 6392348485</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <a href="Images/my-cv.pdf" download class="btn btn2">Download CV</a>
+      </div>
+      <div class="contact-right">
+        <form name="submit-to-google-sheet">
+          <input type="text" name="Name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+        <span id="msg"></span>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <p>Thanks for visiting my portfolio ❤️</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
